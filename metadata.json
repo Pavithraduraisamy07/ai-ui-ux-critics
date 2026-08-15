@@ -1,0 +1,6 @@
+{
+  "name": "AI UI/UX Critics",
+  "description": "AI-powered design feedback and UI/UX analysis for better digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
